@@ -1,0 +1,274 @@
+{"kind":"deck","id":"pr/w56smp","name":"Deck"}
+{"kind":"layout","layoutId":"c58cdf8c-5625-464c-b52e-c9bdd42d9cbe","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"353a313f-3926-4ed0-9b2e-e95c0c97cf8e","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/k9d153","slide":1,"title":"PROJECT-IT9115 DEFENCE PRESENTATION","textShapes":4}
+{"kind":"shape","id":"sh/r65wjudg","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":1,"bbox":[0,0,1280,54]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":1,"text":"PROJECT-IT9115 DEFENCE PRESENTATION","textPreview":"PROJECT-IT9115 DEFENCE PRESENTATION","textChars":35,"textLines":1,"bbox":[76,17,560,22]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":1,"text":"Fake News Detection and Content Analysis","textPreview":"Fake News Detection and Content Analysis","textChars":40,"textLines":1,"bbox":[76,160,760,144]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":1,"text":"A Django-based decision-support prototype for detecting news credibility, suspicious claims, and scam/phishing risk.","textPreview":"A Django-based decision-support prototype for detecting news credibility, suspicious claims, and scam/phishing risk.","textChars":116,"textLines":1,"bbox":[80,330,690,88]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":1,"text":"Shritika Shrestha | Student ID: 20250776\nSupervisor: Amzadullah Baig | Co-Supervisor: Seyed Hosseini\nWhitecliffe | Submission: 10 July 2026","textPreview":"Shritika Shrestha | Student ID: 20250776 | Supervisor: Amzadullah Baig | Co-Supervisor: Seyed Hosseini | Whitecliffe | Submission: 10 Jul...","textChars":139,"textLines":3,"bbox":[82,500,690,88]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":1,"bbox":[76,446,180,4]}
+{"kind":"image","id":"im/0bi9s36h","slide":1,"name":"","alt":"Home Page.png","bbox":[810,140,350,395]}
+{"kind":"notes","id":"nt/k9d153","slide":1,"text":""}
+{"kind":"slide","id":"sl/z86hry","slide":2,"title":"OPENING","textShapes":13}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":2,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":2,"text":"OPENING","textPreview":"OPENING","textChars":7,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/z61032ls","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":2,"text":"The defence answers the marking criteria directly","textPreview":"The defence answers the marking criteria directly","textChars":49,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":2,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":2,"text":"Literature","textPreview":"Literature","textChars":10,"textLines":1,"bbox":[96,190,180,28]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":2,"text":"What previous studies do well, what they miss, and where this project fits.","textPreview":"What previous studies do well, what they miss, and where this project fits.","textChars":75,"textLines":1,"bbox":[300,190,770,38]}
+{"kind":"shape","id":"sh/obm58z25","slide":2,"bbox":[94,238,980,1]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":2,"text":"Methodology","textPreview":"Methodology","textChars":11,"textLines":1,"bbox":[96,268,180,28]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":2,"text":"Why Django, TF-IDF, Logistic Regression, source checks, and risk rules were selected.","textPreview":"Why Django, TF-IDF, Logistic Regression, source checks, and risk rules were selected.","textChars":85,"textLines":1,"bbox":[300,268,770,38]}
+{"kind":"shape","id":"sh/4nap4r65","slide":2,"bbox":[94,316,980,1]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":2,"text":"Implementation","textPreview":"Implementation","textChars":14,"textLines":1,"bbox":[96,346,180,28]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":2,"text":"How the prototype works and how the features connect to user decisions.","textPreview":"How the prototype works and how the features connect to user decisions.","textChars":71,"textLines":1,"bbox":[300,346,770,38]}
+{"kind":"shape","id":"sh/twra5gbq","slide":2,"bbox":[94,394,980,1]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":2,"text":"Results","textPreview":"Results","textChars":7,"textLines":1,"bbox":[96,424,180,28]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":2,"text":"Model accuracy, comparison, interpretation, limitations, and evaluation needs.","textPreview":"Model accuracy, comparison, interpretation, limitations, and evaluation needs.","textChars":78,"textLines":1,"bbox":[300,424,770,38]}
+{"kind":"shape","id":"sh/m58z25kb","slide":2,"bbox":[94,472,980,1]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":2,"text":"Discussion","textPreview":"Discussion","textChars":10,"textLines":1,"bbox":[96,502,180,28]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":2,"text":"Legal, cultural, ethical impacts, recommendations, and future improvements.","textPreview":"Legal, cultural, ethical impacts, recommendations, and future improvements.","textChars":75,"textLines":1,"bbox":[300,502,770,38]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":2,"bbox":[94,550,980,1]}
+{"kind":"notes","id":"nt/z86hry","slide":2,"text":""}
+{"kind":"slide","id":"sl/c5eb57","slide":3,"title":"PROBLEM AND AIM","textShapes":14}
+{"kind":"shape","id":"sh/j6tovaho","slide":3,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":3,"text":"PROBLEM AND AIM","textPreview":"PROBLEM AND AIM","textChars":15,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":3,"text":"The problem is not just fake news; it is unsafe digital judgement","textPreview":"The problem is not just fake news; it is unsafe digital judgement","textChars":65,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/ji5snelo","slide":3,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":3,"text":"Users paste many kinds of online content: news claims, brand updates, suspicious messages, and links asking for money or credentials.","textPreview":"Users paste many kinds of online content: news claims, brand updates, suspicious messages, and links asking for money or credentials.","textChars":133,"textLines":1,"bbox":[84,178,1040,62]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":3,"bbox":[90,292,245,118]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":3,"text":"4 modes","textPreview":"4 modes","textChars":7,"textLines":1,"bbox":[110,312,205,42]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":3,"text":"Auto Detect, News, Product / Brand, Scam / Phishing","textPreview":"Auto Detect, News, Product / Brand, Scam / Phishing","textChars":51,"textLines":1,"bbox":[108,360,209,36]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":3,"bbox":[380,292,245,118]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":3,"text":"Risk-aware","textPreview":"Risk-aware","textChars":10,"textLines":1,"bbox":[400,312,205,42]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":3,"text":"Low, medium, and high-risk communication","textPreview":"Low, medium, and high-risk communication","textChars":40,"textLines":1,"bbox":[398,360,209,36]}
+{"kind":"shape","id":"sh/87ed8bat","slide":3,"bbox":[670,292,245,118]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":3,"text":"Explainable","textPreview":"Explainable","textChars":11,"textLines":1,"bbox":[690,312,205,42]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":3,"text":"Result label plus reasons and source guidance","textPreview":"Result label plus reasons and source guidance","textChars":45,"textLines":1,"bbox":[688,360,209,36]}
+{"kind":"shape","id":"sh/1gvy90je","slide":3,"bbox":[960,292,245,118]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":3,"text":"Prototype","textPreview":"Prototype","textChars":9,"textLines":1,"bbox":[980,312,205,42]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":3,"text":"Academic web system, not a final truth authority","textPreview":"Academic web system, not a final truth authority","textChars":48,"textLines":1,"bbox":[978,360,209,36]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":3,"text":"Research aim","textPreview":"Research aim","textChars":12,"textLines":1,"bbox":[92,476,180,28]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":3,"text":"To design and evaluate a web-based content analysis system that helps users make safer judgements while clearly communicating model limitations.","textPreview":"To design and evaluate a web-based content analysis system that helps users make safer judgements while clearly communicating model limit...","textChars":144,"textLines":1,"bbox":[92,516,1000,56]}
+{"kind":"notes","id":"nt/c5eb57","slide":3,"text":""}
+{"kind":"slide","id":"sl/e9sez5","slide":4,"title":"PART A","textShapes":4}
+{"kind":"shape","id":"sh/j6tovaho","slide":4,"bbox":[0,0,44,720]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":4,"text":"PART A","textPreview":"PART A","textChars":6,"textLines":1,"bbox":[96,146,520,30]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":4,"text":"Literature review and project gap","textPreview":"Literature review and project gap","textChars":33,"textLines":1,"bbox":[96,208,860,120]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":4,"text":"The project builds on machine learning research, but extends it with user-facing risk explanation.","textPreview":"The project builds on machine learning research, but extends it with user-facing risk explanation.","textChars":98,"textLines":1,"bbox":[100,350,760,90]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1120,620,80,30]}
+{"kind":"notes","id":"nt/e9sez5","slide":4,"text":""}
+{"kind":"slide","id":"sl/bpbpbk","slide":5,"title":"LITERATURE REVIEW","textShapes":10}
+{"kind":"shape","id":"sh/vmtwra5g","slide":5,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":5,"text":"LITERATURE REVIEW","textPreview":"LITERATURE REVIEW","textChars":17,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":5,"text":"The literature supports ML detection, but the gap is user guidance","textPreview":"The literature supports ML detection, but the gap is user guidance","textChars":66,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/vy90je9c","slide":5,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":5,"text":"What studies do well","textPreview":"What studies do well","textChars":20,"textLines":1,"bbox":[74,180,330,32]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":5,"text":"- Show text classification can separate fake and real news\n- Compare models using labelled news datasets\n- Support TF-IDF and classical ML as transparent baselines","textPreview":"- Show text classification can separate fake and real news | - Compare models using labelled news datasets | - Support TF-IDF and classic...","textChars":163,"textLines":3,"bbox":[74,234,330,250]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":5,"text":"What they lack","textPreview":"What they lack","textChars":14,"textLines":1,"bbox":[462,180,330,32]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":5,"text":"- Often focus on accuracy more than user interpretation\n- Limited coverage of scam/phishing or financial-risk language\n- Less attention to source context, ethics, and cultural risk","textPreview":"- Often focus on accuracy more than user interpretation | - Limited coverage of scam/phishing or financial-risk language | - Less attenti...","textChars":180,"textLines":3,"bbox":[462,234,330,250]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":5,"text":"How this project responds","textPreview":"How this project responds","textChars":25,"textLines":1,"bbox":[850,180,330,32]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":5,"text":"- Combines ML prediction with rule-based cybersecurity indicators\n- Shows human-readable reasons instead of only a label\n- Treats the app as decision support, not absolute truth","textPreview":"- Combines ML prediction with rule-based cybersecurity indicators | - Shows human-readable reasons instead of only a label | - Treats the...","textChars":177,"textLines":3,"bbox":[850,234,330,250]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":5,"text":"Critical position: higher marks come from explaining why previous work is useful but incomplete. This prototype fills the practical gap between model output and safer user action.","textPreview":"Critical position: higher marks come from explaining why previous work is useful but incomplete. This prototype fills the practical gap b...","textChars":179,"textLines":1,"bbox":[86,570,1030,58]}
+{"kind":"notes","id":"nt/bpbpbk","slide":5,"text":""}
+{"kind":"slide","id":"sl/nrsrnp","slide":6,"title":"METHODOLOGY","textShapes":5}
+{"kind":"shape","id":"sh/nyd0z610","slide":6,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":6,"text":"METHODOLOGY","textPreview":"METHODOLOGY","textChars":11,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/54zidony","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":6,"text":"The design favours transparent, testable choices over extra complexity","textPreview":"The design favours transparent, testable choices over extra complexity","textChars":70,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/nap4r65w","slide":6,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":6,"text":"Methodological justification","textPreview":"Methodological justification","textChars":28,"textLines":1,"bbox":[650,180,440,30]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":6,"text":"- Design science approach: build, test, reflect, and improve the artefact\n- TF-IDF keeps text features interpretable for an academic prototype\n- Logistic Regression provides strong performance with explainable behaviour\n- Django supports a complete web workflow: input, analysis, storage, and pages\n- Rule-based risk checks cover financial and phishing language that pure news models may miss","textPreview":"- Design science approach: build, test, reflect, and improve the artefact | - TF-IDF keeps text features interpretable for an academic pr...","textChars":392,"textLines":5,"bbox":[650,230,470,292]}
+{"kind":"image","id":"im/d4vmtwra","slide":6,"name":"","alt":"FND_Methodology_Flowchart.png","bbox":[78,186,510,338]}
+{"kind":"notes","id":"nt/nrsrnp","slide":6,"text":""}
+{"kind":"slide","id":"sl/7mzvi3","slide":7,"title":"SOLUTION DESIGN","textShapes":11}
+{"kind":"shape","id":"sh/i5sneloj","slide":7,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":7,"text":"SOLUTION DESIGN","textPreview":"SOLUTION DESIGN","textChars":15,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":7,"text":"The architecture connects model prediction with source and risk indicators","textPreview":"The architecture connects model prediction with source and risk indicators","textChars":74,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":7,"bbox":[64,170,138,4]}
+{"kind":"shape","id":"sh/p4r65wju","slide":7,"bbox":[78,250,156,94]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":7,"text":"User input","textPreview":"User input","textChars":10,"textLines":1,"bbox":[90,278,132,36]}
+{"kind":"shape","id":"sh/72x4nap4","slide":7,"bbox":[240,280,38,34]}
+{"kind":"shape","id":"sh/ih4byhgn","slide":7,"bbox":[270,250,156,94]}
+{"kind":"textbox","id":"sh/032lszqt","slide":7,"text":"Preprocess text","textPreview":"Preprocess text","textChars":15,"textLines":1,"bbox":[282,278,132,36]}
+{"kind":"shape","id":"sh/tovahoza","slide":7,"bbox":[432,280,38,34]}
+{"kind":"shape","id":"sh/ixczed8v","slide":7,"bbox":[462,250,156,94]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":7,"text":"TF-IDF vectorizer","textPreview":"TF-IDF vectorizer","textChars":17,"textLines":1,"bbox":[474,278,132,36]}
+{"kind":"shape","id":"sh/0fepkzup","slide":7,"bbox":[624,280,38,34]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":7,"bbox":[654,250,156,94]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":7,"text":"LR classifier","textPreview":"LR classifier","textChars":13,"textLines":1,"bbox":[666,278,132,36]}
+{"kind":"shape","id":"sh/bulwval8","slide":7,"bbox":[816,280,38,34]}
+{"kind":"shape","id":"sh/0je9cvix","slide":7,"bbox":[846,250,156,94]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":7,"text":"Risk + source checks","textPreview":"Risk + source checks","textChars":20,"textLines":1,"bbox":[858,278,132,36]}
+{"kind":"shape","id":"sh/xobm58z2","slide":7,"bbox":[1008,280,38,34]}
+{"kind":"shape","id":"sh/83itgfml","slide":7,"bbox":[1038,250,156,94]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":7,"text":"Explainable result","textPreview":"Explainable result","textChars":18,"textLines":1,"bbox":[1050,278,132,36]}
+{"kind":"textbox","id":"sh/qxs72x4n","slide":7,"text":"Design principle","textPreview":"Design principle","textChars":16,"textLines":1,"bbox":[92,438,240,32]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":7,"text":"A model score alone is not enough for public-facing credibility work. The system therefore adds source cues, risk indicators, confidence explanation, and user guidance.","textPreview":"A model score alone is not enough for public-facing credibility work. The system therefore adds source cues, risk indicators, confidence ...","textChars":168,"textLines":1,"bbox":[92,486,1010,60]}
+{"kind":"notes","id":"nt/7mzvi3","slide":7,"text":""}
+{"kind":"slide","id":"sl/yydnia","slide":8,"title":"PART A","textShapes":4}
+{"kind":"shape","id":"sh/032lszqt","slide":8,"bbox":[0,0,44,720]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":8,"text":"PART A","textPreview":"PART A","textChars":6,"textLines":1,"bbox":[96,146,520,30]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":8,"text":"Implementation and testing evidence","textPreview":"Implementation and testing evidence","textChars":35,"textLines":1,"bbox":[96,208,860,120]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":8,"text":"The prototype demonstrates a working system, not only a model experiment.","textPreview":"The prototype demonstrates a working system, not only a model experiment.","textChars":73,"textLines":1,"bbox":[100,350,760,90]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1120,620,80,30]}
+{"kind":"notes","id":"nt/yydnia","slide":8,"text":""}
+{"kind":"slide","id":"sl/l15iuf","slide":9,"title":"IMPLEMENTATION","textShapes":5}
+{"kind":"shape","id":"sh/wra5gbq1","slide":9,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":9,"text":"IMPLEMENTATION","textPreview":"IMPLEMENTATION","textChars":14,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":9,"text":"The web prototype turns the model into a usable decision support tool","textPreview":"The web prototype turns the model into a usable decision support tool","textChars":69,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":9,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":9,"text":"Implemented features","textPreview":"Implemented features","textChars":20,"textLines":1,"bbox":[650,184,420,30]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":9,"text":"- Home detector with selectable analysis modes\n- Mode Guide explaining the purpose of each check\n- Latest News page for current-source awareness\n- Learn and Insights pages for education and reflection\n- Prediction log and support/contact workflow","textPreview":"- Home detector with selectable analysis modes | - Mode Guide explaining the purpose of each check | - Latest News page for current-sourc...","textChars":246,"textLines":5,"bbox":[650,234,470,274]}
+{"kind":"image","id":"im/29gr2p8n","slide":9,"name":"","alt":"Home Page.png","bbox":[76,184,525,340]}
+{"kind":"notes","id":"nt/l15iuf","slide":9,"text":""}
+{"kind":"slide","id":"sl/ylkpv2","slide":10,"title":"IMPLEMENTATION","textShapes":6}
+{"kind":"shape","id":"sh/0je9cvix","slide":10,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":10,"text":"IMPLEMENTATION","textPreview":"IMPLEMENTATION","textChars":14,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/tcj6tova","slide":10,"text":"Cybersecurity indicators strengthen the project beyond news labels","textPreview":"Cybersecurity indicators strengthen the project beyond news labels","textChars":66,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/0rqd4vmt","slide":10,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":10,"text":"Why this matters","textPreview":"Why this matters","textChars":16,"textLines":1,"bbox":[642,178,380,30]}
+{"kind":"textbox","id":"sh/tovahoza","slide":10,"text":"- Financial language is treated carefully because money requests increase user harm\n- Urgency, credentials, bank details, and prize claims raise risk level\n- The result explains why the content may be risky\n- The system avoids claiming that AI output is final proof","textPreview":"- Financial language is treated carefully because money requests increase user harm | - Urgency, credentials, bank details, and prize cla...","textChars":265,"textLines":4,"bbox":[642,230,490,242]}
+{"kind":"textbox","id":"sh/032lszqt","slide":10,"text":"This directly supports the rubric's implementation and ethical-analysis criteria.","textPreview":"This directly supports the rubric's implementation and ethical-analysis criteria.","textChars":81,"textLines":1,"bbox":[642,520,470,48]}
+{"kind":"image","id":"im/e1w7mp0b","slide":10,"name":"","alt":"Mode Guide.png","bbox":[76,188,505,322]}
+{"kind":"notes","id":"nt/ylkpv2","slide":10,"text":""}
+{"kind":"slide","id":"sl/gblbm7","slide":11,"title":"IMPLEMENTATION","textShapes":12}
+{"kind":"shape","id":"sh/3m94fu18","slide":11,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":11,"text":"IMPLEMENTATION","textPreview":"IMPLEMENTATION","textChars":14,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":11,"text":"Testing checks both technical behaviour and user-facing outcomes","textPreview":"Testing checks both technical behaviour and user-facing outcomes","textChars":64,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":11,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/sji5snel","slide":11,"text":"Input handling","textPreview":"Input handling","textChars":14,"textLines":1,"bbox":[86,190,420,30]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":11,"text":"Empty or low-quality text should not produce misleading confidence.","textPreview":"Empty or low-quality text should not produce misleading confidence.","textChars":67,"textLines":1,"bbox":[86,234,430,70]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":11,"text":"Mode logic","textPreview":"Mode logic","textChars":10,"textLines":1,"bbox":[660,190,420,30]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":11,"text":"News, product, scam, and auto modes must trigger suitable guidance.","textPreview":"News, product, scam, and auto modes must trigger suitable guidance.","textChars":67,"textLines":1,"bbox":[660,234,430,70]}
+{"kind":"textbox","id":"sh/z61032ls","slide":11,"text":"Risk levels","textPreview":"Risk levels","textChars":11,"textLines":1,"bbox":[86,370,420,30]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":11,"text":"Money and credential requests require stricter risk classification.","textPreview":"Money and credential requests require stricter risk classification.","textChars":67,"textLines":1,"bbox":[86,414,430,70]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":11,"text":"Interface pages","textPreview":"Interface pages","textChars":15,"textLines":1,"bbox":[660,370,420,30]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":11,"text":"Home, latest news, mode guide, learn, insights, and contact pages must load correctly.","textPreview":"Home, latest news, mode guide, learn, insights, and contact pages must load correctly.","textChars":86,"textLines":1,"bbox":[660,414,430,70]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":11,"text":"Defence point: show that testing was not only about accuracy. It also checked whether the prototype communicates risk responsibly.","textPreview":"Defence point: show that testing was not only about accuracy. It also checked whether the prototype communicates risk responsibly.","textChars":130,"textLines":1,"bbox":[92,585,980,44]}
+{"kind":"notes","id":"nt/gblbm7","slide":11,"text":""}
+{"kind":"slide","id":"sl/rgd0v0","slide":12,"title":"PART A","textShapes":4}
+{"kind":"shape","id":"sh/d8bat47y","slide":12,"bbox":[0,0,44,720]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":12,"text":"PART A","textPreview":"PART A","textChars":6,"textLines":1,"bbox":[96,146,520,30]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":12,"text":"Results and critical analysis","textPreview":"Results and critical analysis","textChars":29,"textLines":1,"bbox":[96,208,860,120]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":12,"text":"The model performs well, but the defence should interpret what the numbers mean.","textPreview":"The model performs well, but the defence should interpret what the numbers mean.","textChars":80,"textLines":1,"bbox":[100,350,760,90]}
+{"kind":"textbox","id":"sh/d0z61032","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1120,620,80,30]}
+{"kind":"notes","id":"nt/rgd0v0","slide":12,"text":""}
+{"kind":"slide","id":"sl/bsc9g1","slide":13,"title":"RESULTS","textShapes":18}
+{"kind":"shape","id":"sh/vixczed8","slide":13,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":13,"text":"RESULTS","textPreview":"RESULTS","textChars":7,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":13,"text":"Logistic Regression produced the strongest baseline result","textPreview":"Logistic Regression produced the strongest baseline result","textChars":58,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/val87ed8","slide":13,"bbox":[64,170,138,4]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":13,"bbox":[82,178,230,118]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":13,"text":"44,898","textPreview":"44,898","textChars":6,"textLines":1,"bbox":[102,198,190,42]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":13,"text":"Total articles in dataset","textPreview":"Total articles in dataset","textChars":25,"textLines":1,"bbox":[100,246,194,36]}
+{"kind":"shape","id":"sh/v6psfil0","slide":13,"bbox":[336,178,230,118]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":13,"text":"21,417","textPreview":"21,417","textChars":6,"textLines":1,"bbox":[356,198,190,42]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":13,"text":"Real news articles","textPreview":"Real news articles","textChars":18,"textLines":1,"bbox":[354,246,194,36]}
+{"kind":"shape","id":"sh/twra5gbq","slide":13,"bbox":[590,178,230,118]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":13,"text":"23,481","textPreview":"23,481","textChars":6,"textLines":1,"bbox":[610,198,190,42]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":13,"text":"Fake news articles","textPreview":"Fake news articles","textChars":18,"textLines":1,"bbox":[608,246,194,36]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":13,"bbox":[844,178,230,118]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":13,"text":"4,134","textPreview":"4,134","textChars":5,"textLines":1,"bbox":[864,198,190,42]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":13,"text":"Held-out test samples","textPreview":"Held-out test samples","textChars":21,"textLines":1,"bbox":[862,246,194,36]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":13,"text":"Model comparison","textPreview":"Model comparison","textChars":16,"textLines":1,"bbox":[90,354,300,30]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":13,"text":"Logistic Regression","textPreview":"Logistic Regression","textChars":19,"textLines":1,"bbox":[94,408,255,24]}
+{"kind":"shape","id":"sh/uxc3ylc7","slide":13,"bbox":[370,410,620,26]}
+{"kind":"shape","id":"sh/ji5snelo","slide":13,"bbox":[370,410,593.59,26]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":13,"text":"95.74%","textPreview":"95.74%","textChars":6,"textLines":1,"bbox":[1010,406,90,28]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":13,"text":"Support Vector Machine","textPreview":"Support Vector Machine","textChars":22,"textLines":1,"bbox":[94,470,255,24]}
+{"kind":"shape","id":"sh/ulwval87","slide":13,"bbox":[370,472,620,26]}
+{"kind":"shape","id":"sh/j6tovaho","slide":13,"bbox":[370,472,583.42,26]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":13,"text":"94.10%","textPreview":"94.10%","textChars":6,"textLines":1,"bbox":[1010,468,90,28]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":13,"text":"Naive Bayes","textPreview":"Naive Bayes","textChars":11,"textLines":1,"bbox":[94,532,255,24]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":13,"bbox":[370,534,620,26]}
+{"kind":"shape","id":"sh/j2t83itg","slide":13,"bbox":[370,534,565.44,26]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":13,"text":"91.20%","textPreview":"91.20%","textChars":6,"textLines":1,"bbox":[1010,530,90,28]}
+{"kind":"notes","id":"nt/bsc9g1","slide":13,"text":""}
+{"kind":"slide","id":"sl/rvqpbd","slide":14,"title":"RESULTS","textShapes":8}
+{"kind":"shape","id":"sh/zupwb2hw","slide":14,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":14,"text":"RESULTS","textPreview":"RESULTS","textChars":7,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":14,"text":"Accuracy is useful, but the defence must discuss error cost","textPreview":"Accuracy is useful, but the defence must discuss error cost","textChars":59,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/z61032ls","slide":14,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":14,"text":"Why Logistic Regression was selected","textPreview":"Why Logistic Regression was selected","textChars":36,"textLines":1,"bbox":[88,180,450,30]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":14,"text":"- Highest reported baseline accuracy: 95.74%\n- Efficient enough for a web prototype\n- More interpretable than complex black-box models\n- Works well with TF-IDF features and supports explanation","textPreview":"- Highest reported baseline accuracy: 95.74% | - Efficient enough for a web prototype | - More interpretable than complex black-box model...","textChars":193,"textLines":4,"bbox":[88,230,470,230]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":14,"text":"What should be added for stronger evidence","textPreview":"What should be added for stronger evidence","textChars":42,"textLines":1,"bbox":[650,180,470,30]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":14,"text":"- Confusion matrix to show true and false classifications\n- Precision to measure fake-news labelling reliability\n- Recall to measure missed fake-news cases\n- F1-score to balance precision and recall","textPreview":"- Confusion matrix to show true and false classifications | - Precision to measure fake-news labelling reliability | - Recall to measure ...","textChars":198,"textLines":4,"bbox":[650,230,480,230]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":14,"text":"Defence wording: I chose Logistic Regression beyond accuracy because it balances performance, explainability, speed, and suitability for responsible user-facing output.","textPreview":"Defence wording: I chose Logistic Regression beyond accuracy because it balances performance, explainability, speed, and suitability for ...","textChars":168,"textLines":1,"bbox":[92,535,980,58]}
+{"kind":"notes","id":"nt/rvqpbd","slide":14,"text":""}
+{"kind":"slide","id":"sl/fgqthr","slide":15,"title":"RESULTS","textShapes":5}
+{"kind":"shape","id":"sh/6tovahoz","slide":15,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":15,"text":"RESULTS","textPreview":"RESULTS","textChars":7,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":15,"text":"The system contribution is practical integration, not claiming perfect truth detection","textPreview":"The system contribution is practical integration, not claiming perfect truth detection","textChars":86,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":15,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":15,"text":"Critical interpretation","textPreview":"Critical interpretation","textChars":23,"textLines":1,"bbox":[650,176,430,30]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":15,"text":"- The model is strong on article-style English data\n- Short messages and social media posts may behave differently\n- False positives may damage trust in legitimate information\n- False negatives may allow risky content to pass unchecked\n- Therefore results must be shown with warnings and source cues","textPreview":"- The model is strong on article-style English data | - Short messages and social media posts may behave differently | - False positives ...","textChars":299,"textLines":5,"bbox":[650,226,470,286]}
+{"kind":"image","id":"im/kre1w7mp","slide":15,"name":"","alt":"Insights.png","bbox":[76,186,500,310]}
+{"kind":"notes","id":"nt/fgqthr","slide":15,"text":""}
+{"kind":"slide","id":"sl/2jhuve","slide":16,"title":"PART A AND B","textShapes":4}
+{"kind":"shape","id":"sh/8bat47y1","slide":16,"bbox":[0,0,44,720]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":16,"text":"PART A AND B","textPreview":"PART A AND B","textChars":12,"textLines":1,"bbox":[96,146,520,30]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":16,"text":"Discussion, recommendations, and defence readiness","textPreview":"Discussion, recommendations, and defence readiness","textChars":50,"textLines":1,"bbox":[96,208,860,120]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":16,"text":"The final section shows judgement about impact, limitations, and next steps.","textPreview":"The final section shows judgement about impact, limitations, and next steps.","textChars":76,"textLines":1,"bbox":[100,350,760,90]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":16,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1120,620,80,30]}
+{"kind":"notes","id":"nt/2jhuve","slide":16,"text":""}
+{"kind":"slide","id":"sl/5jujvd","slide":17,"title":"DISCUSSION","textShapes":10}
+{"kind":"shape","id":"sh/0nuxc3yl","slide":17,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":17,"text":"DISCUSSION","textPreview":"DISCUSSION","textChars":10,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":17,"text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":17,"text":"Legal, cultural, and ethical impacts shape how the tool should be used","textPreview":"Legal, cultural, and ethical impacts shape how the tool should be used","textChars":70,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/0z61032l","slide":17,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":17,"text":"Legal","textPreview":"Legal","textChars":5,"textLines":1,"bbox":[90,198,300,32]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":17,"text":"Avoid defamatory or absolute labels. Present results as guidance and include a privacy notice if deployed.","textPreview":"Avoid defamatory or absolute labels. Present results as guidance and include a privacy notice if deployed.","textChars":106,"textLines":1,"bbox":[90,248,300,145]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":17,"text":"Cultural","textPreview":"Cultural","textChars":8,"textLines":1,"bbox":[450,198,300,32]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":17,"text":"Language, local context, sarcasm, and trust cues vary across communities and may affect interpretation.","textPreview":"Language, local context, sarcasm, and trust cues vary across communities and may affect interpretation.","textChars":103,"textLines":1,"bbox":[450,248,300,145]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":17,"text":"Ethical","textPreview":"Ethical","textChars":7,"textLines":1,"bbox":[810,198,300,32]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":17,"text":"Explain model limits, reduce over-reliance, and protect users from harm caused by confident but wrong outputs.","textPreview":"Explain model limits, reduce over-reliance, and protect users from harm caused by confident but wrong outputs.","textChars":110,"textLines":1,"bbox":[810,248,300,145]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":17,"text":"Marker-facing point: the project is strongest when it shows awareness that automated labels can influence people, organisations, and public trust.","textPreview":"Marker-facing point: the project is strongest when it shows awareness that automated labels can influence people, organisations, and publ...","textChars":146,"textLines":1,"bbox":[90,520,980,58]}
+{"kind":"notes","id":"nt/5jujvd","slide":17,"text":""}
+{"kind":"slide","id":"sl/yabgha","slide":18,"title":"RECOMMENDATIONS","textShapes":4}
+{"kind":"shape","id":"sh/wval87ed","slide":18,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":18,"text":"RECOMMENDATIONS","textPreview":"RECOMMENDATIONS","textChars":15,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":18,"text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":18,"text":"The clearest recommendations focus on safer use and better evidence","textPreview":"The clearest recommendations focus on safer use and better evidence","textChars":67,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":18,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":18,"text":"- Add a clear privacy notice before collecting or storing pasted content\n- Strengthen source verification with trusted fact-checking and domain reputation signals\n- Add multilingual support and test non-English content separately\n- Conduct user testing to check whether explanations are understandable\n- Add precision, recall, F1-score, and a confusion matrix to the evaluation dashboard\n- Compare with transformer models only after the baseline is fully evaluated","textPreview":"- Add a clear privacy notice before collecting or storing pasted content | - Strengthen source verification with trusted fact-checking an...","textChars":464,"textLines":6,"bbox":[92,184,980,360]}
+{"kind":"notes","id":"nt/yabgha","slide":18,"text":""}
+{"kind":"slide","id":"sl/z9szv5","slide":19,"title":"DEFENCE Q&A","textShapes":11}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":19,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":19,"text":"DEFENCE Q&A","textPreview":"DEFENCE Q&A","textChars":11,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/7u54zido","slide":19,"text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":19,"text":"Likely defence questions can be answered with project evidence","textPreview":"Likely defence questions can be answered with project evidence","textChars":62,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":19,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":19,"text":"Why not use only deep learning?","textPreview":"Why not use only deep learning?","textChars":31,"textLines":1,"bbox":[94,178,430,28]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":19,"text":"The project needed an explainable, efficient baseline; Logistic Regression fitted the academic prototype and deployment scope.","textPreview":"The project needed an explainable, efficient baseline; Logistic Regression fitted the academic prototype and deployment scope.","textChars":126,"textLines":1,"bbox":[540,178,560,54]}
+{"kind":"textbox","id":"sh/wval87ed","slide":19,"text":"Is 95.74% enough?","textPreview":"Is 95.74% enough?","textChars":17,"textLines":1,"bbox":[94,274,430,28]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":19,"text":"It is strong, but not enough alone. Precision, recall, F1-score, and confusion matrix should be added for deeper evaluation.","textPreview":"It is strong, but not enough alone. Precision, recall, F1-score, and confusion matrix should be added for deeper evaluation.","textChars":124,"textLines":1,"bbox":[540,274,560,54]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":19,"text":"What is novel?","textPreview":"What is novel?","textChars":14,"textLines":1,"bbox":[94,370,430,28]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":19,"text":"The integration of news credibility, source cues, scam/phishing risk, modes, and human-readable explanations in one web tool.","textPreview":"The integration of news credibility, source cues, scam/phishing risk, modes, and human-readable explanations in one web tool.","textChars":125,"textLines":1,"bbox":[540,370,560,54]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":19,"text":"What is the biggest limitation?","textPreview":"What is the biggest limitation?","textChars":31,"textLines":1,"bbox":[94,466,430,28]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":19,"text":"Generalisation beyond English article-style data, especially short posts, multilingual content, sarcasm, and emerging events.","textPreview":"Generalisation beyond English article-style data, especially short posts, multilingual content, sarcasm, and emerging events.","textChars":125,"textLines":1,"bbox":[540,466,560,54]}
+{"kind":"notes","id":"nt/z9szv5","slide":19,"text":""}
+{"kind":"slide","id":"sl/eofccc","slide":20,"title":"CLOSING","textShapes":7}
+{"kind":"shape","id":"sh/t83itgfm","slide":20,"bbox":[0,0,1280,42]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":20,"text":"CLOSING","textPreview":"CLOSING","textChars":7,"textLines":1,"bbox":[64,10,650,22]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":20,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1160,10,56,22]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":20,"text":"The project demonstrates a complete, responsible prototype","textPreview":"The project demonstrates a complete, responsible prototype","textChars":58,"textLines":1,"bbox":[64,72,970,70]}
+{"kind":"shape","id":"sh/twra5gbq","slide":20,"bbox":[64,170,138,4]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":20,"text":"Final claim","textPreview":"Final claim","textChars":11,"textLines":1,"bbox":[96,190,240,34]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":20,"text":"The Fake News Detection and Content Analysis system meets the project goal by combining machine learning, web implementation, cyber-risk indicators, and explainable user guidance.","textPreview":"The Fake News Detection and Content Analysis system meets the project goal by combining machine learning, web implementation, cyber-risk ...","textChars":179,"textLines":1,"bbox":[96,244,980,82]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":20,"text":"Best mark focus","textPreview":"Best mark focus","textChars":15,"textLines":1,"bbox":[96,390,260,34]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":20,"text":"- Emphasise critical analysis, not just description\n- Show why each technical choice was justified\n- Discuss limitations openly and connect them to recommendations\n- Answer questions using evidence from the report and prototype","textPreview":"- Emphasise critical analysis, not just description | - Show why each technical choice was justified | - Discuss limitations openly and c...","textChars":227,"textLines":4,"bbox":[96,442,850,150]}
+{"kind":"notes","id":"nt/eofccc","slide":20,"text":""}
